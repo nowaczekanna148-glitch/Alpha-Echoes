@@ -1,0 +1,9 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="alphaechoes"
+version="1.0.0"
+displayName="Alpha Echoes"
+authors="Community project"
+description="""A nostalgic tribute to Minecraft Alpha 1.1.2_02. Adds an Alpha Relic and classic-inspired crafting content."""

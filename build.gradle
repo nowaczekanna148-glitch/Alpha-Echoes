@@ -1,17 +1,17 @@
 plugins {
     id 'java'
-    id 'net.neoforged.moddev' version '2.0.+'
+    id 'net.minecraftforge.gradle' version '6.0.+'
 }
 
 group = 'com.example'
 version = '1.0.0'
-base.archivesName = 'alpha-echoes-1.21.1'
+base.archivesName = 'alpha-echoes-1.20.1'
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
 repositories { mavenCentral() }
 
 dependencies { }
 
-neoForge { version = '21.1.172' }
+minecraft { mappings channel: 'official', version: '1.20.1' }\n\n minecraft { runs { client { workingDirectory project.file('run') } server { workingDirectory project.file('run') } } }\n\ndependencies { minecraft 'net.minecraftforge:forge:1.20.1-47.3.0' }
 tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

@@ -1,4 +1,4 @@
-# Alpha Echoes — 1.21.1
+# Alpha Echoes — 1.20.1
 
 A small, original Minecraft mod inspired by the atmosphere and visual language of Minecraft Alpha 1.1.2_02.
 
@@ -6,7 +6,7 @@ A small, original Minecraft mod inspired by the atmosphere and visual language o
 - **Alpha Relic** item with an original 16×16 pixel texture.
 - Crafting recipe: 4 cobblestone, 4 gold nuggets, and 1 apple.
 - Creative inventory entry.
-- Separate project for NeoForge.
+- Separate project for Forge.
 
 ## Build
 Install the matching JDK (21 for NeoForge 1.21.1; 17 for Forge 1.20.1) and Gradle 8.x.
