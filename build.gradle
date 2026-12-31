@@ -1,0 +1,17 @@
+plugins {
+    id 'java'
+    id 'net.neoforged.moddev' version '2.0.+'
+}
+
+group = 'com.example'
+version = '1.0.0'
+base.archivesName = 'alpha-echoes-1.21.1'
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories { mavenCentral() }
+
+dependencies { }
+
+neoForge { version = '21.1.172' }
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

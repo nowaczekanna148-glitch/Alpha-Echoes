@@ -1,0 +1,1 @@
+pluginManagement { repositories { gradlePluginPortal(); maven { url = 'https://maven.neoforged.net/releases' }; maven { url = 'https://maven.minecraftforge.net' } } }\nrootProject.name = 'alpha-echoes'\n
